@@ -1,0 +1,8 @@
+streamlit
+langgraph
+langchain-openai
+langchain-community
+faiss-cpu
+sqlalchemy
+pandas
+openai
